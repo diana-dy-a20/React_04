@@ -1,0 +1,38 @@
+/* ========================================================================= */
+/* Стилі писав чат  */
+/* Global/Body Styles (You might keep this in a global CSS file like index.css or App.css) */
+/* Or you can put it here, but it will be globally applied. */
+body {
+	font-family: 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+	background-color: #f0f2f5;
+	/* Легкий сірий фон */
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	min-height: 100vh;
+	margin: 0;
+}
+
+/* ========================================================================= */
+/* Messenger Container (MessengerManager) */
+/* ========================================================================= */
+.messengerContainer {
+	/* Змінено на camelCase, щоб відповідало styles.messengerContainer */
+	display: flex;
+	flex-direction: column;
+	width: 100%;
+	max-width: 500px;
+	/* Обмежте ширину месенджера */
+	height: 90vh;
+	/* Висота вікна чату */
+	max-height: 700px;
+	/* Максимальна висота */
+	background-color: #ffffff;
+	border-radius: 12px;
+	box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+	/* М'яка тінь */
+	overflow: hidden;
+	/* Щоб вміст не виходив за рамки */
+}

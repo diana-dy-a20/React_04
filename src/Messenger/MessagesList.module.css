@@ -1,0 +1,37 @@
+/* ========================================================================= */
+/* Стилі писав чат  */
+/* Messages List (MessagesList) */
+/* ========================================================================= */
+.messagesList {
+	/* Змінено на camelCase */
+	flex-grow: 1;
+	/* Займе весь доступний простір по вертикалі */
+	padding: 20px;
+	overflow-y: auto;
+	/* Дозволяє прокрутку повідомлень */
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+	/* Відстань між повідомленнями */
+	background-color: #e5edf5;
+	/* Дуже світлий фон для області повідомлень */
+}
+
+/* Scrollbar styling (for WebKit browsers like Chrome, Safari) */
+.messagesList::-webkit-scrollbar {
+	width: 8px;
+}
+
+.messagesList::-webkit-scrollbar-track {
+	background: #f0f2f5;
+	border-radius: 10px;
+}
+
+.messagesList::-webkit-scrollbar-thumb {
+	background: #cdd4da;
+	border-radius: 10px;
+}
+
+.messagesList::-webkit-scrollbar-thumb:hover {
+	background: #aab2b8;
+}

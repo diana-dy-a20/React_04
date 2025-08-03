@@ -1,0 +1,58 @@
+/* ========================================================================= */
+/* Message Item (MessageItem) */
+/* Стилі писав чат  */
+/* ========================================================================= */
+.messageItem {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	/* Повідомлення вирівняні по лівому краю */
+	max-width: 80%;
+	/* Обмежте ширину повідомлення */
+	background-color: #ffffff;
+	padding: 12px 15px;
+	border-radius: 18px;
+	/* Сильніше округлені кути для бульбашки */
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+	/* Легка тінь для бульбашок */
+	word-wrap: break-word;
+	/* Перенос довгих слів */
+	line-height: 1.4;
+	font-size: 15px;
+}
+
+.messageContent {
+	margin-bottom: 8px;
+	/* Відступ між текстом і діями */
+	color: #333333;
+}
+
+.messageActions {
+	display: flex;
+	gap: 8px;
+	/* Відстань між кнопками */
+	align-items: center;
+	font-size: 13px;
+	color: #666666;
+}
+
+.messageActions button {
+	display: flex;
+	align-items: center;
+	gap: 4px;
+	background: none;
+	border: none;
+	cursor: pointer;
+	padding: 5px 8px;
+	border-radius: 15px;
+	transition: background-color 0.2s ease;
+	color: #666666;
+}
+
+.messageActions button:hover {
+	background-color: #f0f0f0;
+}
+
+.messageActions button img {
+	vertical-align: middle;
+}

@@ -1,0 +1,69 @@
+/* ========================================================================= */
+/* Message Form (MessageForm) */
+/* Стилі писав чат  */
+/* ========================================================================= */
+.messageForm {
+	/* Змінено на camelCase */
+	display: flex;
+	padding: 15px 20px;
+	border-top: 1px solid #e0e0e0;
+	background-color: #f9f9f9;
+	gap: 10px;
+}
+
+.messageInput {
+	/* Змінено на camelCase */
+	flex-grow: 1;
+	/* Займе весь доступний простір */
+	padding: 12px 15px;
+	border: 1px solid #dddddd;
+	border-radius: 25px;
+	/* Сильно округлені кути */
+	font-size: 16px;
+	outline: none;
+	/* Прибираємо стандартний outline */
+	transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.messageInput:focus {
+	/* Змінено на camelCase */
+	border-color: #007bff;
+	/* Колір рамки при фокусі */
+	box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.2);
+	/* Легка тінь при фокусі */
+}
+
+.sendButton {
+	/* Змінено на camelCase */
+	background-color: #007bff;
+	/* Основний синій колір */
+	color: #ffffff;
+	border: none;
+	padding: 12px 20px;
+	border-radius: 25px;
+	/* Сильно округлені кути */
+	cursor: pointer;
+	font-size: 16px;
+	font-weight: 500;
+	transition: background-color 0.2s ease, transform 0.1s ease;
+	white-space: nowrap;
+	/* Щоб текст не переносився */
+}
+
+.sendButton:hover {
+	/* Змінено на camelCase */
+	background-color: #0056b3;
+	/* Темніший синій при наведенні */
+}
+
+.sendButton:active {
+	/* Змінено на camelCase */
+	transform: translateY(1px);
+	/* Невеликий ефект натискання */
+}
+
+.sendButton:disabled {
+	/* Змінено на camelCase */
+	background-color: #cccccc;
+	cursor: not-allowed;
+}

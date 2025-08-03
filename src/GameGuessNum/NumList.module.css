@@ -1,0 +1,12 @@
+/* NumList.module.css */
+/* Стилі писав чат */
+
+.numListContainer {
+	display: flex;
+	gap: 15px;
+	/* Відстань між елементами чисел */
+	justify-content: center;
+	padding: 10px;
+	min-height: 80px;
+	/* Щоб контейнер не зменшувався, якщо всі числа невідомі */
+}
